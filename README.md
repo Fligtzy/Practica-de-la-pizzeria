@@ -1,8 +1,10 @@
 # Practica-de-la-pizzeria
 
--**Estudiante:** Fausto Junior Moreno Santana
--**Matrícula:** 2025-1582
--**Materia:** Programación Básica
+**Estudiante:** Fausto Junior Moreno Santana
+
+**Matrícula:** 2025-1582
+
+**Materia:** Programación Básica
 
 ## Descripción del Programa
 Aplicación de Windows Forms en C# que registra pedidos de la pizzería La Toscana. Organiza los controles con `Panel` y `GroupBox` y calcula el total a pagar según el tamaño, los extras, la cantidad y el tipo de entrega.
