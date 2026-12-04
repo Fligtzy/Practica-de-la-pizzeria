@@ -25,9 +25,12 @@ Subtotal, descuento, recargo y total con dos decimales.
 Ejemplo: 2 pizzas medianas con queso extra y pepperoni, para llevar → subtotal RD$ 1,260.00, descuento RD$ 63.00, recargo RD$ 0.00, **total RD$ 1,197.00**.
 
 ## Capturas
-- Estado inicial:<img width="805" height="840" alt="image" src="https://github.com/user-attachments/assets/70038edd-78b3-42bc-8330-1c456c51416b" />
+- Estado inicial:
+- <img width="805" height="840" alt="image" src="https://github.com/user-attachments/assets/70038edd-78b3-42bc-8330-1c456c51416b" />
 
-- Con un cálculo realizado: <img width="815" height="828" alt="image" src="https://github.com/user-attachments/assets/65f28670-451e-4d04-9cb5-96c9e26d442c" />
+- Con un cálculo realizado:
+- <img width="815" height="828" alt="image" src="https://github.com/user-attachments/assets/65f28670-451e-4d04-9cb5-96c9e26d442c" />
 
-- Con un mensaje de validación:<img width="815" height="829" alt="image" src="https://github.com/user-attachments/assets/313c2909-33e0-47a5-b91d-11412ae12fd2" />
+- Con un mensaje de validación:
+- <img width="815" height="829" alt="image" src="https://github.com/user-attachments/assets/313c2909-33e0-47a5-b91d-11412ae12fd2" />
 
