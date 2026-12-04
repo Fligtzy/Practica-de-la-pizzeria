@@ -10,7 +10,7 @@ namespace PizzeriaLaToscana
             InitializeComponent();
         }
 
-        // Habilita los extras solo cuando hay un tamaño elegido
+       
         private void rbTamano_CheckedChanged(object sender, EventArgs e)
         {
             grpExtras.Enabled = rbPersonal.Checked || rbMediana.Checked || rbFamiliar.Checked;
